@@ -4,7 +4,6 @@
 [![Go](https://img.shields.io/github/go-mod/go-version/goravel/slack)](https://go.dev/)
 [![Release](https://img.shields.io/github/release/goravel/slack.svg)](https://github.com/goravel/slack/releases)
 [![Test](https://github.com/goravel/slack/actions/workflows/test.yml/badge.svg)](https://github.com/goravel/slack/actions)
-[![Report Card](https://goreportcard.com/badge/github.com/goravel/slack)](https://goreportcard.com/report/github.com/goravel/slack)
 [![Codecov](https://codecov.io/gh/goravel/slack/branch/master/graph/badge.svg)](https://codecov.io/gh/goravel/slack)
 ![License](https://img.shields.io/github/license/goravel/slack)
 
@@ -16,10 +15,6 @@ using the Slack Web API (`chat.postMessage` + a bot token) instead of
 Incoming Webhooks — so `RouteNotificationFor("slack")` can return a
 channel name like `#general` or a user ID for a DM, rather than being
 locked to whichever single channel an Incoming Webhook was created for.
-
-## Version
-
-Not yet tagged 
 
 ## Install
 
